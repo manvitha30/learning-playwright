@@ -28,4 +28,6 @@ To verify your answer, run the file with Node.js and check the console output.
 | `11_switch_statements.js` | `switch`, `case`, `break`, `default`, fall-through, grouping | 10 |
 | `12_loops.js` | `for`, `while`, `do...while`, nested loops, `break` | 9 |
 | `13_mixed_practice.js` | Combines multiple concepts from all chapters | 8 |
-| **Total** | | **103** |
+| `14_user_inputs.js` | `readline`, `fs` stdin, `Number()` conversion, browser `prompt()` vs Node | 8 |
+| `15_arrays.js` | Creation, access, add/remove, searching, iteration, `map`/`filter`, sort, slice, concat/join, `isArray`/`every`/`some`, copy, destructuring | 13 |
+| **Total** | | **124** |
