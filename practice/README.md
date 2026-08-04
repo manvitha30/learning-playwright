@@ -30,4 +30,5 @@ To verify your answer, run the file with Node.js and check the console output.
 | `13_mixed_practice.js` | Combines multiple concepts from all chapters | 8 |
 | `14_user_inputs.js` | `readline`, `fs` stdin, `Number()` conversion, browser `prompt()` vs Node | 8 |
 | `15_arrays.js` | Creation, access, add/remove, searching, iteration, `map`/`filter`, sort, slice, concat/join, `isArray`/`every`/`some`, copy, destructuring | 13 |
-| **Total** | | **124** |
+| `16_functions.js` | Declarations, the four function types, expressions, arrow functions (implicit return, block body), IIFE, hoisting | 10 |
+| **Total** | | **134** |

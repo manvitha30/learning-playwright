@@ -151,7 +151,8 @@ LearnPlaywright3x/
 │   ├── 88_REAL.js                           # same status-code check in all three styles
 │   └── 89.fn.js                             # IIFE — anonymous and arrow form
 ├── MCQ/
-│   └── Array_MCQ.md                         # array practice multiple-choice questions
+│   ├── Array_MCQ.md                        # array practice multiple-choice questions
+│   └── Functions_MCQ.md                    # functions practice multiple-choice questions
 └── IQ_Notes/
     ├── README.md                             # reusable prompt template for new IQ notes
     ├── Source_Code_ByteCODE_Binary_IQ.md      # source vs bytecode vs machine code
@@ -1339,7 +1340,7 @@ console.log(isSuccess(204), isSuccess(300)); // true false
 
 ## MCQ — Practice Questions
 
-**Concept:** [`MCQ/Array_MCQ.md`](MCQ/Array_MCQ.md) is a growing bank of short multiple-choice questions to self-test the concepts from each chapter, starting with arrays.
+**Concept:** [`MCQ/Array_MCQ.md`](MCQ/Array_MCQ.md) and [`MCQ/Functions_MCQ.md`](MCQ/Functions_MCQ.md) are a growing bank of short multiple-choice questions to self-test the concepts from each chapter, starting with arrays and functions.
 
 **Why:** Recall under exam-style pressure is different from reading, quick MCQs surface the gaps (like `push` returning the new length, not the array) before an interview does.
 
