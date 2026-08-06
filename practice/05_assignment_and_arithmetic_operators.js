@@ -14,7 +14,18 @@
 // ============================================================
 
 // Write your code here:
-
+let counter = 10
+console.log(counter) // 10
+counter += 5
+console.log(counter) // 15
+counter -= 3
+console.log(counter) // 12
+counter *= 2
+console.log(counter) // 24
+counter /= 4
+console.log(counter) // 6
+counter %= 3
+console.log(counter) // 0
 
 // ============================================================
 // Q2: Write code that checks if a number is even or odd using %.
@@ -22,28 +33,38 @@
 // ============================================================
 
 // Write your code here:
-
+arr = [7,24,101]
+for (let i =0; i < arr.length; i++){
+    if (arr[i] % 2 == 0){
+        console.log("Even")
+    } else{
+        console.log("Odd")
+    }
+}
 
 // ============================================================
 // Q3: Write code that calculates:
-//     - 2 raised to the power 10 (use **)
+//     - 2 raised to the power 10 
 //     - 3 raised to the power 4
-//     - Square root of 144 (hint: 144 ** 0.5)
+//     - Square root of 144 
 //     Print all three.
 // ============================================================
 
 // Write your code here:
+console.log(2**10)
+console.log(3**4)
+console.log(144**0.5)
 
 
 // ============================================================
 // Q4: Predict what happens. Then explain in a comment.
-//     let value = 10;
-//     value = "now I'm a string";
-//     console.log(typeof value);
+    // let value = 10;
+    // value = "now I'm a string";
+    // console.log(typeof value);
 // ============================================================
 
-// Your PREDICTION: _________________
-// Your EXPLANATION:
+// Your PREDICTION: String
+// Your EXPLANATION: value got reassigned to a string in the second line
 
 
 // ============================================================
@@ -54,7 +75,17 @@
 // ============================================================
 
 // Write your code here:
+let itemPrice = 499
+let quantity = 3
+let discount = 50
+let taxRate = 0.18
 
+let subtotal = itemPrice*quantity
+let afterDiscount = subtotal - discount
+let taxAmount = afterDiscount*taxRate
+let finalTotal = taxAmount+afterDiscount
+
+console.log(subtotal, afterDiscount, taxAmount, finalTotal)
 
 // ============================================================
 // Q6: What is the difference between / and %?
@@ -63,19 +94,20 @@
 // ============================================================
 
 // Write your code here:
+console.log(17/5);
+console.log(17%5);
 
 
 // ============================================================
 // Q7: Fix the bug: This code should calculate the year-over-year growth
 //     percentage. Last year = 1500, this year = 1800.
-//     Formula: ((thisYear - lastYear) / lastYear) * 100
 //     The following code has a bug — find and fix it.
 // ============================================================
 
 // Write your code here:
 let lastYear = 1500;
 let thisYear = 1800;
-let growth = thisYear - lastYear / lastYear * 100; // BUG: missing parentheses
+let growth = ((thisYear - lastYear) / lastYear) * 100; // BUG: missing parentheses
 console.log('Growth:', growth, '%'); // should be 20%
 
 
@@ -88,6 +120,10 @@ console.log('Growth:', growth, '%'); // should be 20%
 // ============================================================
 
 // Write your code here:
+let seconds = 125
+let extra_seconds = seconds % 60
+let minutes = (seconds-extra_seconds)/60
+console.log(`${minutes} minutes and ${extra_seconds} seconds`);
 
 
 // ============================================================
