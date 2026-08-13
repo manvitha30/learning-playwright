@@ -9,47 +9,51 @@
 // ============================================================
 
 // Your PREDICTION:
-// typeof "hello"      → ___________
-// typeof 42           → ___________
-// typeof true         → ___________
-// typeof undefined    → ___________
-// typeof null         → ___________
-// typeof []           → ___________
-// typeof function(){} → ___________
-// typeof 100n         → ___________
+// typeof "hello"      → string
+// typeof 42           → number
+// typeof true         → boolean
+// typeof undefined    → undefined
+// typeof null         → object
+// typeof []           → object
+// typeof function(){} → function
+// typeof 100n         → bigint
 
 // Write your code here:
-
-
+list = ["hello", 42, true, undefined, null, [], function(){}, 100n]
+list.forEach(element => {
+  console.log(typeof(element))
+}); 
 // ============================================================
 // Q2: Predict the output of each console.log. Then run and verify.
-//     let a = 5;
-//     console.log(a++);  // prints _____
-//     console.log(a);    // prints _____
-//
-//     let b = 5;
-//     console.log(++b);  // prints _____
-//     console.log(b);    // prints _____
+    let a = 5;
+    console.log(a++);  // prints 5
+    console.log(a);    // prints 6
+
+    let b = 5;
+    console.log(++b);  // prints 6
+    console.log(b);    // prints 6
 // ============================================================
 
 // Your PREDICTION:
-// a++  → _____
-// a    → _____
-// ++b  → _____
-// b    → _____
+// a++  → 5
+// a    → 6
+// ++b  → 6
+// b    → 6
 
 
 // ============================================================
 // Q3: What's the value of x and y after these lines?
-//     let x = 10;
-//     let y = x++;
+    // let x = 10;
+    // let y = x++;
 //     Write your prediction, then verify.
 // ============================================================
 
-// Your PREDICTION: x = _____, y = _____
+// Your PREDICTION: x = 11, y = 10
 
 // Write your code here:
-
+let x = 10;
+let y = x++;
+console.log(x, y)
 
 // ============================================================
 // Q4: Write a for loop that counts from 1 to 5 using ++i (pre-increment).
@@ -58,7 +62,14 @@
 // ============================================================
 
 // Write your code here:
-// Your answer: They produce ________ output because _______________
+// Your answer: They produce same output because the order of increment does not effect the for loop as the variable updation only happens after the iteration
+let i 
+for (i=1;i<=5; ++i){
+  console.log(i)
+}
+for (i=1;i<=5; i++){
+  console.log(i)
+}
 
 
 // ============================================================
@@ -69,6 +80,10 @@
 // ============================================================
 
 // Write your code here:
+let values =[null, undefined, 0, "", false]
+values.forEach( i => {
+  console.log( i ?? "default", i || "default")
+})
 
 
 // ============================================================
@@ -79,7 +94,10 @@
 // ============================================================
 
 // Write your code here:
-
+let testValues = [undefined, null, 0, 5]
+testValues.forEach(i => {
+  console.log( i ?? "10")
+})
 
 // ============================================================
 // Q7: What's wrong with this code? Explain.
@@ -87,6 +105,7 @@
 // ============================================================
 
 // Your EXPLANATION:
+// ?? cannot be mixed with && or || in the same expression without brackets () segregating them.
 
 // ============================================================
 // Q8: Write a function formatTestStatus(testCount) that uses a
@@ -96,6 +115,14 @@
 // ============================================================
 
 // Write your code here:
+
+function formatTestStatus(testCount){
+ let count = testCount ?? 0
+ console.log(`Executing ${count} tests`)
+}
+formatTestStatus(null)
+formatTestStatus(5)
+
 
 
 // ============================================================
