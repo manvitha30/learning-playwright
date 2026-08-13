@@ -15,8 +15,10 @@
 // ============================================================
 
 // Write your code here:
-
-
+let age = 21
+console.log((age>=18)?"yes":"no")
+age = 16
+console.log((age>=18)?"yes":"no")
 // ============================================================
 // Q2: Write a ternary that prints "✅ PASS" if actualStatusCode
 //     equals expectedStatusCode, otherwise prints "❌ FAIL".
@@ -24,7 +26,13 @@
 // ============================================================
 
 // Write your code here:
-
+let actualStatusCode, expectedStatusCode
+actualStatusCode = 200
+expectedStatusCode = 200
+console.log((actualStatusCode === expectedStatusCode)?"✅ PASS":"❌ FAIL")
+actualStatusCode = 404
+expectedStatusCode = 200
+console.log((actualStatusCode === expectedStatusCode)?"✅ PASS":"❌ FAIL")
 
 // ============================================================
 // Q3: A Playwright test should launch Chrome in headless mode
@@ -33,6 +41,10 @@
 // ============================================================
 
 // Write your code here:
+let isCI=true
+console.log(isCI==true?"headless mode": "headed mode")
+isCI=false
+console.log(isCI==true?"headless mode": "headed mode")
 
 
 // ============================================================
@@ -42,16 +54,23 @@
 // ============================================================
 
 // Write your code here:
-
+let responsetime = 450
+let SLA = 500
+console.log(responsetime <= SLA ? "Within SLA ✅" : "SLA breached ❌")
+responsetime = 600
+console.log(responsetime <= SLA ? "Within SLA ✅" : "SLA breached ❌")
 
 // ============================================================
-// Q5: What's wrong with this code?
+// Q5: This code works, but it's REDUNDANT. Explain why, then
+//     write the simpler one-line version.
 //     let result = condition ? true : false;
-//     Write the correct version in one line.
+//     (Assume `condition` is already a boolean.)
 // ============================================================
 
 // Your EXPLANATION + FIX:
-
+//since condition is already a boolean we dont need to again write a ternary operation, we can directly use it as a variable
+let condition = true
+let result = condition
 
 // ============================================================
 // Q6: Use a NESTED ternary as a flat ladder to map an HTTP status
@@ -64,6 +83,18 @@
 // ============================================================
 
 // Write your code here:
+let codes = [200, 301, 404, 500]
+for (let i=0 ; i < codes.length; i++){
+  code = codes[i]
+  console.log((code >=100 && code <=299)? "Success": (
+            (code >=300 && code <=399)? "Redirect":(
+            (code >=400 && code <=499)? "Client Error":(
+            (code >=500)? "Server Error": "Invalid"
+          )
+        )
+      )
+    )
+}
 
 
 // ============================================================
@@ -77,7 +108,18 @@
 // ============================================================
 
 // Write your code here:
-
+let temperatures = [42, 35, 25, 15, 5]
+for (let i=0 ; i < temperatures.length; i++){
+  temperature = temperatures[i]
+  console.log((temperature >=40)? "Very Hot": (
+            (temperature >=30 )? "Hot":(
+            (temperature >=20 )? "Warm":(
+            (temperature >=10)? "Cool": "Cold"
+          )
+        )
+      )
+    )
+}
 
 // ============================================================
 // Q8: When should you NOT use a nested ternary?
@@ -85,7 +127,7 @@
 // ============================================================
 
 // Your answer:
-
+//when we have complex logic or too many conditions its better to avoid nested ternary operators to improve readability.
 
 // ============================================================
 // ANSWERS

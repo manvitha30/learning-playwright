@@ -9,7 +9,9 @@
 // ============================================================
 
 // Write your code here:
-
+let string = "Hello" +" "+ "World"
+console.log(string)
+console.log(string += "!")
 
 // ============================================================
 // Q2: Predict the output. Explain WHY.
@@ -20,10 +22,10 @@
 // ============================================================
 
 // Your PREDICTION + EXPLANATION:
-// 1 + 2   → _____
-// 1 + "2" → _____ because __________________________________
-// "1" + 2 → _____ because __________________________________
-// "1"+"2" → _____ because __________________________________
+// 1 + 2   → 3
+// 1 + "2" → 12 because since 2 is a string 1 is also assumed to be a string
+// "1" + 2 → 12 because since 1 is a string 2 is also assumed to be a string
+// "1"+"2" → 12 because both the operands are strings
 
 // console.log(1 + 2);
 // console.log(1 + "2");
@@ -39,7 +41,8 @@
 // ============================================================
 
 // Write your code here:
-
+let testName = "Login Test", status = "passed", duration = 1250
+console.log(`Test: ${testName} | Status: ${status} | Duration: ${duration}ms`)
 
 // ============================================================
 // Q4: Print three values using console.log with commas (not +):
@@ -48,7 +51,7 @@
 // ============================================================
 
 // Write your code here:
-// Your answer: console.log adds ________ between arguments
+// Your answer: console.log adds "space" between arguments
 
 
 // ============================================================
@@ -62,6 +65,14 @@
 // ============================================================
 
 // Write your code here:
+let passed = 8, failed = 2
+console.log(`
+    Test Report:
+    ===============
+    Total: ${passed+failed}
+    Passed: ${passed}
+    Failed: ${failed}
+    `)
 
 
 // ============================================================
@@ -74,6 +85,12 @@
 // ============================================================
 
 // Write your code here:
+let  environment = "staging"
+let  endpoint = "users"
+
+console.log(`https://${environment}-api.example.com/${endpoint}`)
+environment = "prod"
+console.log(`https://${environment}-api.example.com/${endpoint}`)
 
 
 // ============================================================
