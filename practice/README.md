@@ -18,7 +18,6 @@ To verify your answer, run the file with Node.js and check the console output.
 | `01_variables_and_scope.js` | `let`, `const`, `var`, block/function scope, hoisting | 8 |
 | `02_identifiers_and_comments.js` | Identifier rules, naming conventions, comments | 6 |
 | `03_literals_and_types.js` | String, number, boolean, null, undefined literals | 8 |
-| `04_numbers_and_bigint.js` | Number formats, BigInt, Infinity, NaN | 8 |
 | `05_assignment_and_arithmetic_operators.js` | `=`, `+=`, `-=`, `*=`, `/=`, `%=`, `+`, `-`, `*`, `/`, `%`, `**` | 8 |
 | `06_comparison_and_logical_operators.js` | `===`, `==`, `!==`, `!=`, `>`, `<`, `>=`, `<=`, `&&`, `||`, `!` | 10 |
 | `07_string_operators_and_templates.js` | `+` concat, `+=`, template literals, interpolation | 6 |
@@ -35,4 +34,7 @@ To verify your answer, run the file with Node.js and check the console output.
 | `18_strings.js` | Quotes, template literals, access, searching, extracting substrings, replace/trim, split/join, conversion, immutability | 9 |
 | `19_objects.js` | Create/access objects, add/update/delete, reference vs value, methods & `this`, nested objects | 8 |
 | `20_multi_dim_arrays.js` | 2D grids, traversal, row sums, searching, `*` patterns (right/left/pyramid) | 9 |
-| **Total** | | **167** |
+| `21_callbacks.js` | Passing functions, sync vs async, error-first callbacks, callback hell | 6 |
+| `22_promises.js` | Create/resolve/reject, `.then`/`.catch`/`.finally`, chaining, `all`/`allSettled`/`race` | 9 |
+| `23_async_await.js` | `async` functions, `await`, try/catch, rewriting `.then()` chains | 6 |
+| **Total** | | **188** |
