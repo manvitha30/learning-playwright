@@ -31,4 +31,8 @@ To verify your answer, run the file with Node.js and check the console output.
 | `14_user_inputs.js` | `readline`, `fs` stdin, `Number()` conversion, browser `prompt()` vs Node | 8 |
 | `15_arrays.js` | Creation, access, add/remove, searching, iteration, `map`/`filter`, sort, slice, concat/join, `isArray`/`every`/`some`, copy, destructuring | 13 |
 | `16_functions.js` | Declarations, the four function types, expressions, arrow functions (implicit return, block body), IIFE, hoisting | 10 |
-| **Total** | | **134** |
+| `17_scope_and_closures.js` | Global vs local scope, nested scope, closures, counter pattern, retry/rate-limit helpers | 7 |
+| `18_strings.js` | Quotes, template literals, access, searching, extracting substrings, replace/trim, split/join, conversion, immutability | 9 |
+| `19_objects.js` | Create/access objects, add/update/delete, reference vs value, methods & `this`, nested objects | 8 |
+| `20_multi_dim_arrays.js` | 2D grids, traversal, row sums, searching, `*` patterns (right/left/pyramid) | 9 |
+| **Total** | | **167** |
