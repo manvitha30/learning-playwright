@@ -116,7 +116,6 @@ console.log('Growth:', growth, '%'); // should be 20%
 //     minutes and remaining seconds.
 //     Input: 125 → "2 minutes and 5 seconds"
 //     Input: 63  → "1 minutes and 3 seconds"
-//     HINT: Use / and %.
 // ============================================================
 
 // Write your code here:

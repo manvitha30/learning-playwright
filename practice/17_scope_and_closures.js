@@ -92,7 +92,6 @@
 //     envA.set("token", "abc");
 //     envB.set("token", "xyz");
 //     Print both envs — each should have its OWN token.
-//     Tip: start with a fresh object copied from baseEnv.
 // ============================================================
 
 // Write your code here:

@@ -29,7 +29,6 @@
 // ============================================================
 // Q3: A Playwright test should launch Chrome in headless mode
 //     when running in CI (isCI = true), otherwise headed mode.
-//     Use a ternary to set the browserMode variable.
 //     Test both cases.
 // ============================================================
 

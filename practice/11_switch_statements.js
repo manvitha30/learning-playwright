@@ -10,7 +10,6 @@
 //     "Firefox"                     → "Gecko"
 //     "Safari"                      → "WebKit"
 //     Anything else                 → "Unknown browser"
-//     HINT: Group Chrome/Edge/Brave cases together.
 //     Test with: "Chrome", "Firefox", "Safari", "IE"
 // ============================================================
 

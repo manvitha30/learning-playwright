@@ -15,13 +15,13 @@
 // ============================================================
 
 // Your PREDICTION:
-// 5 === '5'         → _____
-// 5 == '5'          → _____
-// '' == 0           → _____
-// '' === 0          → _____
-// '0' == 0          → _____
-// null == undefined  → _____
-// null === undefined → _____
+// 5 === '5'         → False
+// 5 == '5'          → True
+// '' == 0           → true
+// '' === 0          → False
+// '0' == 0          → True
+// null == undefined  → False
+// null === undefined → False
 
 // console.log(5 === '5');
 // console.log(5 == '5');
@@ -38,6 +38,7 @@
 // ============================================================
 
 // Your EXPLANATION:
+// when we want strict check on the type of the oparands being checked then we use === if the comparision is not strict then == will suffice.
 
 
 // ============================================================
@@ -48,9 +49,9 @@
 // ============================================================
 
 // Your PREDICTION + EXPLANATION:
-// null >= 0 → _____ because __________________________________
-// null > 0  → _____ because __________________________________
-// null == 0 → _____ because __________________________________
+// null >= 0 → true because >= interprets null as 0 so 0=0 true
+// null > 0  → false because > interprets null as 0 sp 0>0 false
+// null == 0 → false because == interprets null as undefined so undefined not equal to 0
 
 // console.log(null >= 0);
 // console.log(null > 0);
@@ -64,7 +65,29 @@
 // ============================================================
 
 // Write your code here:
+let isLoggedIn = true
+let hasPermission = false
+if (isLoggedIn && hasPermission){
+  console.log("Playwright test will run")
+} else{
+  console.log("Playwright test will not run")
+}
 
+isLoggedIn = false
+hasPermission = false
+if (isLoggedIn && hasPermission){
+  console.log("Playwright test will run")
+} else{
+  console.log("Playwright test will not run")
+}
+
+isLoggedIn = true
+hasPermission = true
+if (isLoggedIn && hasPermission){
+  console.log("Playwright test will run")
+} else{
+  console.log("Playwright test will not run")
+}
 
 // ============================================================
 // Q5: Write an OR (||) check: a user can access premium content if
@@ -73,7 +96,13 @@
 // ============================================================
 
 // Write your code here:
-
+let activeSubscription = true
+let freeTrial = false
+if (activeSubscription == true || freeTrial == true){
+  console.log("user can access premium content")
+} else{
+  console.log("user can not access premium content")
+}
 
 // ============================================================
 // Q6: Write a NOT (!) check: a feature flag should print
@@ -81,18 +110,21 @@
 // ============================================================
 
 // Write your code here:
+let isFeatureEnabled = false
 
+if (isFeatureEnabled != true){
+  console.log("Feature disabled")
+}
 
 // ============================================================
 // Q7: What does the following evaluate to? Write your prediction.
 //     true && false || true
 //     true || false && false
-//     HINT: && has higher precedence than ||
 // ============================================================
 
 // Your PREDICTION:
-// true && false || true → _____
-// true || false && false → _____
+// true && false || true → true
+// true || false && false → true
 
 // console.log(true && false || true);
 // console.log(true || false && false);
@@ -105,15 +137,24 @@
 // ============================================================
 
 // Write your code here:
-
+let variable = '0'
+if (variable !== null && variable !== undefined && variable !== ""){
+console.log("Valid Input")
+}
 
 // ============================================================
 // Q9: A test assertion: actualValue is 200, expectedValue is 200.
 //     Write a comparison that prints "PASS" or "FAIL".
-//     Use !== for the check and a ternary.
 // ============================================================
 
 // Write your code here:
+let actualValue = 200
+let expectedValue = 200
+if (actualValue === expectedValue){
+  console.log("PASS")
+} else{
+  console.log("FAIL")
+}
 
 
 // ============================================================
@@ -122,9 +163,9 @@
 //      Explain WHY in a comment.
 // ============================================================
 
-// Your PREDICTION: '' == '0' → _____
+// Your PREDICTION: '' == '0' → true
 // Your EXPLANATION:
-
+// == does not do strict check
 // console.log('' == '0');
 
 

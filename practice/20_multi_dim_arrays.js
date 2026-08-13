@@ -28,8 +28,7 @@
 // Your comments:
 
 // ============================================================
-// Q3: Traverse — print EVERY cell of this test matrix with
-//     nested for loops (use grid[i][j]):
+// Q3: Traverse — print EVERY cell of this test matrix:
 //     let testMatrix = [
 //       ["login", "pass", 200],
 //       ["checkout", "fail", 404],
@@ -47,7 +46,7 @@
 //       [60, 45, 70],   // student 1
 //       [95, 88, 92]    // student 2
 //     ];
-//     1. use map + reduce to get [253, 175, 275]
+//     1. Compute [253, 175, 275] (each student's total)
 //     2. ALSO sum each row with a plain nested loop and print the
 //        same result
 //     Print both results and confirm they match.
@@ -62,7 +61,6 @@
 //       ["search-pass", "filter-fail", "sort-pass"],     // Search
 //       ["checkout-fail", "payment-fail", "confirm-pass"]// Payment
 //     ];
-//     Use nested loops and .includes("fail") to filter.
 // ============================================================
 
 // Write your code here:
@@ -73,8 +71,6 @@
 //     * *
 //     * * *
 //     * * * *
-//     Use process.stdout.write("*") for stars and console.log("")
-//     for the newline.
 // ============================================================
 
 // Write your code here:

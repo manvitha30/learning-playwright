@@ -54,8 +54,8 @@
 
 // ============================================================
 // Q6: Given let scores = [45, 82, 91, 60, 73];
-//     - Use .map() to create 'grades' of "Pass" (>= 70) / "Fail"
-//     - Use .filter() to create 'passing' (scores >= 70)
+//     - Create 'grades' of "Pass" (>= 70) / "Fail"
+//     - Create 'passing' (scores >= 70)
 //     Print both.
 // ============================================================
 
@@ -101,8 +101,8 @@
 
 // ============================================================
 // Q11: Using let scores = [80, 90, 85];
-//      - Use .every() to check ALL are >= 70   (expect true)
-//      - Use .some() to check any is < 70      (expect false)
+//      - Check ALL are >= 70   (expect true)
+//      - Check any is < 70      (expect false)
 //      - Check Array.isArray(scores) and Array.isArray("abc")
 //      Print all three results.
 // ============================================================
@@ -114,7 +114,6 @@
 //      change the original. Then mutate the copy and prove the
 //      original is unchanged.
 //      let original = [1, 2, 3];
-//      HINT: use spread [...original] or .slice()
 // ============================================================
 
 // Write your code here:

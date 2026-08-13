@@ -56,8 +56,7 @@ console.log(null === undefined);
 // ============================================================
 // Q4: A Playwright test returns an API response. Write code that
 //     prints "Missing data" if the response is null or undefined,
-//     and "Data received" otherwise. Use a single condition
-//     (hint: think about which operator checks both null and undefined).
+//     and "Data received" otherwise. Use a single condition.
 // ============================================================
 
 // Write your code here:

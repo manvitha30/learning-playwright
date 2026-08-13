@@ -12,7 +12,6 @@
 //       Test: Login
 //       Status: Pass
 //       Duration: 320ms
-//     (use backticks and a multiline string)
 // ============================================================
 
 // Write your code here:

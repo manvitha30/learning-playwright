@@ -19,7 +19,6 @@
 //     >= 60 → "D"
 //     < 60  → "F"
 //     Test with: 95, 85, 72, 60, 45.
-//     HINT: Order matters — highest range first!
 // ============================================================
 
 // Write your code here:

@@ -13,7 +13,7 @@
 
 // ============================================================
 // Q2: Write a function `getResult(score)` that RETURNS "pass" if
-//     score >= 70, otherwise "fail" (use the ternary operator).
+//     score >= 70, otherwise "fail".
 //     Call it with 85 and 45 and print both results.
 // ============================================================
 

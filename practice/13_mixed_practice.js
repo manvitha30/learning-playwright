@@ -12,7 +12,6 @@
 //     - If divisible by 5 → print "Buzz"
 //     - If divisible by both 3 AND 5 → print "FizzBuzz"
 //     - Otherwise → print the number itself.
-//     Use if/else, %, and &&.
 // ============================================================
 
 // Write your code here:
@@ -24,7 +23,7 @@
 //     - Returns the engine type
 //     - Uses a TERNARY for a one-liner default message
 //     - Uses a TEMPLATE LITERAL to format the output
-//     Test with: "chrome", "CHROME", "safari", "Opera" (hint: normalize case!)
+//     Test with: "chrome", "CHROME", "safari", "Opera"
 // ============================================================
 
 // Write your code here:
@@ -51,7 +50,6 @@
 //     Write a loop over the body keys. For each key:
 //     - Print "FIELD: <key> | VALUE: <value> | TYPE: <type>"
 //     - If the value is null or undefined, print "  → WARNING: missing value"
-//     HINT: Use for...in, template literal, ?? for default, == null check.
 // ============================================================
 
 // Write your code here:
@@ -59,7 +57,7 @@
 
 // ============================================================
 // Q5: SLA checker with retry.
-//     Simulate 3 API calls (use a for loop as a retry loop).
+//     Simulate 3 API calls.
 //     Each call has a response time (array: [1200, 450, 890]).
 //     SLA is 1000ms. For each call:
 //     - Print "Call X: Yms — Within SLA ✅" or "Call X: Yms — SLA breached ❌"
@@ -75,7 +73,6 @@
 //     1. If override is NOT null/undefined → use override
 //     2. Else if environment === "production" → use prodValue
 //     3. Else → use default value
-//     Use ??, if/else, ternary, or any combination.
 //     Test with these scenarios:
 //     override=null, env="staging", prodValue=8080, default=3000 → should use 3000
 //     override=null, env="production", prodValue=8080, default=3000 → should use 8080
@@ -90,7 +87,6 @@
 //     - Uses typeof to check it's a string
 //     - Uses a ternary to decide: if it IS a string, reverse it; else return "NOT A STRING"
 //     - Prints the original and reversed version using template literals
-//     HINT: Reverse by splitting, reversing array, joining.
 //     Test with: "hello world", 42, null
 // ============================================================
 

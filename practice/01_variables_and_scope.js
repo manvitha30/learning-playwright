@@ -97,7 +97,6 @@ console.log(`b is ${b}`)
 // ============================================================
 // Q8: Predict what happens when you run this code. Then fix it so both
 //     console.log statements work without error.
-//     HINT: Which declaration gets hoisted? Which doesn't?
 // ============================================================
 
 // Write your PREDICTION: _________________

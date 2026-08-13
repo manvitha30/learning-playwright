@@ -93,7 +93,6 @@
 //     template literal and ?? to print:
 //     "Executing X tests" if testCount is a number
 //     "Executing 0 tests" if testCount is null or undefined
-//     HINT: Use ?? to provide a default, then use the result in a template literal.
 // ============================================================
 
 // Write your code here:

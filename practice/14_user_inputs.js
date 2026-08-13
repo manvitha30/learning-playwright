@@ -9,8 +9,6 @@
 // ============================================================
 // Q1: Read a name using Node's built-in 'readline', then print:
 //     "Hello, <name>!".
-//     HINT: Copy the setup from 08_chapter_UserInputs/49_Node_UI.js
-//     and change what you ask for.
 // ============================================================
 
 // Write your code here:
@@ -25,8 +23,6 @@
 // ============================================================
 // Q3: Using readline, ask the user to enter TWO numbers, then
 //     print their sum. Remember to convert BOTH inputs.
-//     HINT: Ask the first question, then ask the second INSIDE
-//     the first callback.
 // ============================================================
 
 // Write your code here:
@@ -59,7 +55,6 @@
 // Q6: Using the built-in fs module (like 08/51_Fs.js), read an
 //     entire line from stdin and print:
 //     "You typed: <input>".
-//     HINT: require('fs').readFileSync(0, 'utf8')
 // ============================================================
 
 // Write your code here:

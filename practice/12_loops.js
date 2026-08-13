@@ -12,7 +12,6 @@
 
 // ============================================================
 // Q2: Write a for loop that prints all EVEN numbers from 2 to 20.
-//     HINT: Use the loop variable or a condition inside the body.
 // ============================================================
 
 // Write your code here:
@@ -53,7 +52,6 @@
 //     is up by incrementing an 'attempts' counter.
 //     Maximum 3 attempts. Print each attempt and "Server is up!" on success,
 //     or "Server down after 3 attempts" if all fail.
-//     HINT: Use break to exit early on success.
 // ============================================================
 
 // Write your code here:
